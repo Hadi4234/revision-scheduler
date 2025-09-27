@@ -140,7 +140,7 @@ const TopicForm = ({ onAddTopic }) => {
                         value={startDate}
                         onChange={(e) => setStartDate(e.target.value)}
                         className="w-full p-2 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500"
-                        max={today}
+                        
                         required
                     />
                 </div>
@@ -186,7 +186,7 @@ const App = () => {
             <header className="text-center mb-8">
                 <h1 className="text-4xl font-extrabold text-gray-900 flex items-center justify-center mb-2">
                     <ExternalLink className="w-8 h-8 mr-3 text-emerald-600 rotate-45" />
-                    Revision Scheduler
+                    Revive Scheduler
                 </h1>
                 <p className="text-lg text-gray-600 font-medium">1-3-7-21 Spaced Repetition Tracker</p>
                 <div className="mt-4 p-3 bg-indigo-100 rounded-lg shadow-inner text-indigo-800 text-sm font-medium inline-block">
